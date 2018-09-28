@@ -2,7 +2,7 @@
 # **Welcome to Kane Pickett's Wiki!**
 
 
-## **What Is My Javascript Game:**
+### **What Is My Javascript Game:**
 
 _- My Javascript Game is a version of the Classic Arcade Game "Snake"_
 
