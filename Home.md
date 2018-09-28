@@ -13,7 +13,7 @@ _- Snake is a game about moving a block around the screen in a Grid formation/la
    food. You must get as big as possible without dying_
   
 
-### What Is The Objective Of Snake:
+### The Objective Of Snake:
 
 _- The Objective of the game Snake is to eat as much food as you can without dying. In order to beat the game your must cover the entire grid/ the entire screen as when you eat food you grow in size._
 
