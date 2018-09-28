@@ -1,5 +1,5 @@
 
-# Welcome to the SBHS-Programming_Project_L2 wiki!
+# Welcome to Kane Pickett's Wiki!
 
 
 ## **What Is My Javascript Game:**
