@@ -1,5 +1,5 @@
 
-# **Welcome to Kane Pickett's Wiki!**
+# **Welcome To Kane Pickett's Wiki!**
 
 
 ### **What Is My Javascript Game:**
