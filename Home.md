@@ -1,5 +1,5 @@
 
-# **_Welcome to the SBHS-Programming_Project_L2 wiki!_**
+#_Welcome to the SBHS-Programming_Project_L2 wiki!_
 
 
 ## **What Is My Javascript Game:**
