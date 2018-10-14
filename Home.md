@@ -9,7 +9,7 @@ _- My Javascript Game is a version of the Classic Arcade Game "Snake"_
 
 ### What Is Snake About:
 
-_- Snake is a game about moving a block around the screen in a Grid formation/layout, which grows longer when you eat 
+_- Snake is a game about moving a block around the screen in a Grid formation/layout,  which grows longer when you eat 
    food. You must get as big as possible without dying_
   
 
